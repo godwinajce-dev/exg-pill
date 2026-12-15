@@ -4,7 +4,7 @@ Phone page and firmware for my ExG Pod (BioAmp EXG Pill + Seeed XIAO nRF52840 + 
 
 ## Phone page
 
-https://YOUR-USERNAME.github.io/exg-pod/
+https://godwinajce-dev.github.io/exg-pill/
 
 (Replace YOUR-USERNAME with your GitHub username.)
 
